@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+	th:replace="base::layout(~{::section})">
+<head>
+<meta charset="UTF-8" />
+<title>Home Page</title>
+</head>
+<body>
+	<section class="hero-section">
+		<div class="container">
+			<div class="row align-items-center">
+				<!-- LEFT -->
+				<div class="col-md-6 text-center text-md-start">
+					<p class="tagline">Organize. Manage. Connect.</p>
+					<h1 class="hero-title">
+						<span id="typing-text"></span>
+					</h1>
+					<p class="hero-desc">Smart Contact Manager helps you store,
+						organize and access your contacts anytime, anywhere.</p>
+					<div class="mt-4">
+						<a th:href="@{/signup}" class="btn btn-primary me-2 px-4"> <i
+							class="bi bi-person-plus me-1"></i> Get Started
+						</a> <a href="#" class="btn btn-outline-primary px-4"> <i
+							class="bi bi-play-circle me-1"></i> Watch Demo
+						</a>
+					</div>
+				</div>
+				<!-- RIGHT -->
+				<div class="col-md-6 text-center mt-4 mt-md-0">
+					<img src="/img/hero.png" class="img-fluid hero-img" alt="contact">
+				</div>
+			</div>
+		</div>
+	</section>
+</body>
+</html>
